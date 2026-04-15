@@ -1,0 +1,107 @@
+/* styles.css */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Header + Footer */
+header, footer {
+    background-color: #00477f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Menu Button */
+#menu-btn {
+    margin-top: 10px;
+    padding: 10px;
+}
+
+/* Navigation */
+#nav-menu {
+    display: none;
+    background-color: #222;
+}
+
+#nav-menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+#nav-menu li {
+    padding: 10px;
+}
+
+#nav-menu a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Layout */
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 15px;
+}
+
+section {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.card {
+    background-color: white;
+    padding: 15px;
+
+    transition: transform 0.3s;
+}
+
+/* Updated transform */
+.card:hover {
+    transform: scale(1.1);
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Updated duration */
+.card {
+    animation: fadeIn 1.5s ease-in;
+}
+
+/* Tablet */
+@media screen and (min-width: 768px) {
+
+    #nav-menu {
+        display: block;
+    }
+
+    .cards {
+        flex-direction: row;
+    }
+}
+
+/* Desktop */
+@media screen and (min-width: 1024px) {
+
+    main {
+        max-width: 1100px;
+    }
+}
